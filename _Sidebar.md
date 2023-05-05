@@ -1,0 +1,1 @@
+* [Home](https://github.com/SAIC-iSmart-API/saic-home-assistant-addon/wiki/home)
