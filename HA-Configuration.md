@@ -38,3 +38,5 @@ mqtt:
       payload_on: "true"
       payload_off: "false"
 ```
+
+Found more Topics on this page: [MQTT Topic Hierarchy](https://github.com/orgs/SAIC-iSmart-API/discussions/6)
