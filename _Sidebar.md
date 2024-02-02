@@ -7,7 +7,7 @@
   * [EVCC]()
 
 ## German:
-* [Startseite]()
+* [Startseite](https://github.com/SAIC-iSmart-API/saic-home-assistant-addon/wiki/Startseite)
 * [Installation]()
 * [Konfiguration]
   * [Home Assistant Python Gateway]()
