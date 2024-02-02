@@ -8,7 +8,7 @@
 
 ## German:
 * [Startseite](https://github.com/SAIC-iSmart-API/saic-home-assistant-addon/wiki/Startseite)
-* [Installation]()
+* [Installation](https://github.com/SAIC-iSmart-API/saic-home-assistant-addon/wiki/Installation-(deu))
 * [Konfiguration]
   * [Home Assistant Python Gateway]()
   * [Home Assistant Java Gateway]()
