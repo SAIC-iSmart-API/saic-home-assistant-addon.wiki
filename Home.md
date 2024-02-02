@@ -15,3 +15,4 @@ Thanks goes to:
 * [tisoft](https://github.com/tisoft)
 * [tosate](https://github.com/tosate)
 * [ReverseEngineeringDE](https://github.com/ReverseEngineeringDE)
+* [nanomad](https://github.com/nanomad)
