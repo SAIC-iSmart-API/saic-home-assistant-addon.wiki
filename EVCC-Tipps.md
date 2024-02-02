@@ -51,44 +51,16 @@ Das Gateway muss natürlich irgendwann das Radio im Auto aufwecken damit aktuell
 | vin                   | vehicle identification number to map the charging station information to a vehicle - **required** |
 ```
 
-Obwohl ich eine Easee Wallbox einsetze nutze ich einfach die MQTT-Einstellungen von OpenWB, allerdings kann man sich auch eigene Topics ausdenken:
+Obwohl ich eine Easee Wallbox einsetze nutze ich einfach die MQTT-Einstellungen EVCC:
 ```
 [
     {
-        "chargeStateTopic": "openWB/lp/1/boolChargeStat", 
+        "chargeStateTopic": "evcc/loadpoints/1/charging", 
         "chargingValue": "true",
-        "chargerConnectedTopic": "openWB/lp/1/boolPlugStat", 
+        "chargerConnectedTopic": "evcc/loadpoints/1/connected", 
         "chargerConnectedValue": "true",
         "vin": "XXX"
     }
 ]
 ```
-Was nun getan werden muss ist einmal das setzen des chargerConnectedTopic auf true wenn das Fahrzeug eingesteckt wurde sowie der Status der Wallbox in die Topic chargeStateTopic geschrieben werden. Da beides von evcc bereitgestellt wird nutze ich NodeRed um den Status zu übertragen:
-
-![Screenshot 2024-02-02 22 36 31](https://github.com/SAIC-iSmart-API/saic-home-assistant-addon/assets/59800400/91a6337a-2310-474c-9a22-79e48dd77c7b)
-
-Man könnte zwar auch einfach in der oben gezeigten Konfigurationsdatei die MQTT-Topics von EVCC eintragen, allerdings werden diese alle 10s neu geschrieben. Dadurch wird auch alle 10s das Gateway angesprochen. Mit dem Baustein State_Changed erfolgt das nur wenn der Eingangswert nicht dem Ausgangswert entspricht. 
-Dazu muss man dann aber auch noch die beiden Topics von EVCC in Home Assistant einbinden:
-
-```
-    - name: evcc_loadpoint_connected
-      unique_id: uniqueid__evcc_loadpoint_connected
-      icon: mdi:ev-station
-      state_topic: "evcc/loadpoints/1/connected"
-      payload_on: "true"
-      payload_off: "false"
-      #device_class: problem
-      availability_topic: "evcc/status"
-
-    - name: evcc_loadpoint_charging
-      unique_id: uniqueid__evcc_loadpoint_charging
-      icon: mdi:ev-station
-      state_topic: "evcc/loadpoints/1/charging"
-      payload_on: "true"
-      payload_off: "false"
-      #device_class: problem
-      availability_topic: "evcc/status"
-```
-
-Besonders der letzte Teil ist zugegebenermaßen etwas Umständlich... Aber wie gesagt funktioniert er bisher tadellos. Sicherlich kann man das Ganze noch etwas optimieren, aber getreu dem Motto _never change a running system_ bleibt das bei mir erstmal so.
-
+Dadurch wird das Gateway automatisch von EVCC geweckt. 
