@@ -1,3 +1,6 @@
 * [Home](https://github.com/SAIC-iSmart-API/saic-home-assistant-addon/wiki/home)
 * [Installation](https://github.com/SAIC-iSmart-API/saic-home-assistant-addon/wiki/Installation)
-* [HA Configuration](https://github.com/SAIC-iSmart-API/saic-home-assistant-addon/wiki/HA-Configuration)
+* [Configuration]
+  * [Home Assistant Python Gateway](https://github.com/SAIC-iSmart-API/saic-home-assistant-addon/wiki/)
+  * [Home Assistant Java Gateway](https://github.com/SAIC-iSmart-API/saic-home-assistant-addon/wiki/HA-Configuration-%E2%80%90-Java-Gateway)
+  * [EVCC Tipps]
