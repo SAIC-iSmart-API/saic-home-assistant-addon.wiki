@@ -51,7 +51,7 @@ Das Gateway muss natürlich irgendwann das Radio im Auto aufwecken damit aktuell
 | vin                   | vehicle identification number to map the charging station information to a vehicle - **required** |
 ```
 
-Obwohl ich eine Easee Wallbox einsetze nutze ich einfach die MQTT-Einstellungen EVCC:
+Nutzen wir dazu einfach die MQTT-Topics von EVCC:
 ```
 [
     {
@@ -63,4 +63,4 @@ Obwohl ich eine Easee Wallbox einsetze nutze ich einfach die MQTT-Einstellungen 
     }
 ]
 ```
-Dadurch wird das Gateway automatisch von EVCC geweckt. 
+Dadurch wird das Gateway automatisch von EVCC geweckt. Funktioniert tadellos!
